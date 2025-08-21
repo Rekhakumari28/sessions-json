@@ -1,0 +1,15 @@
+{
+    "_id": "68a6f2c8fc28ca9f15840e2d",
+    "title": "Sun Salutation",
+    "tags": [
+        "yoga",
+        "flexibility",
+        "morning"
+    ],
+    "json_file_url": "https://github.com/Rekhakumari28/sessions-json/blob/main/sessions.json",
+    "status": "published",
+    "userId": "68a6e2df512a85c097d28c1f",
+    "createdAt": "2025-08-21T10:19:52.510Z",
+    "updatedAt": "2025-08-21T10:24:04.610Z",
+    "__v": 1
+}
